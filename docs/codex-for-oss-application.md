@@ -32,7 +32,7 @@ browser sessions, API keys, and account-specific automation state.
 
 Project name: AETHON OSS
 
-Repository URL: to be filled after GitHub remote creation
+Repository URL: https://github.com/HayKo1984/aethon-oss
 
 Short description:
 
@@ -43,3 +43,24 @@ Use of Codex:
 
 Use Codex for code review, test generation, documentation, security hardening, and
 maintainer workflow automation around a local-first agent workspace.
+
+Repository qualification:
+
+AETHON OSS is newly public, but it packages repeatable local-first maintainer
+workflows from an active agent workspace: durable Markdown memory, local RAG
+chunking, auditable automation scripts, and documentation for safer AI-assisted
+maintenance. It is intended as a reusable reference for maintainers building
+inspectable Codex workflows.
+
+API credit usage:
+
+Use API credits to prototype maintainer automation: PR review helpers, issue
+triage, release-note generation from Markdown memory, security checks for
+automation scripts, and local RAG workflows that keep project context durable
+and auditable.
+
+Anything else:
+
+The repository was intentionally sanitized before publication. It excludes
+private memory, credentials, browser sessions, API keys, and account-specific
+automation state while preserving the public patterns and implementation.
