@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AETHON OSS Memory Graph</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Segoe UI, Inter, system-ui, sans-serif;
+      background: #05070d;
+      color: #edf7ff;
+      display: grid;
+      place-items: center;
+    }
+    main {
+      width: min(980px, 92vw);
+      padding: 40px 0;
+    }
+    h1 { margin: 0 0 8px; font-size: clamp(30px, 5vw, 56px); }
+    p { color: #a9b8c7; line-height: 1.6; }
+    .graph {
+      margin-top: 28px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px;
+    }
+    .node {
+      min-height: 150px;
+      border: 1px solid rgba(103, 232, 249, .25);
+      border-radius: 8px;
+      padding: 16px;
+      background: linear-gradient(135deg, rgba(10, 18, 38, .9), rgba(4, 8, 18, .9));
+      box-shadow: 0 0 30px rgba(34, 211, 238, .08);
+    }
+    .date { color: #67e8f9; font-weight: 700; font-size: 13px; }
+    .title { margin-top: 8px; font-size: 18px; font-weight: 700; }
+    .summary { margin-top: 10px; font-size: 14px; color: #b6c6d6; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>AETHON Memory Graph</h1>
+    <p>A standalone public demo of the memory timeline concept. The private system
+    uses real daily notes; this version uses sanitized examples.</p>
+    <section class="graph">
+      <article class="node">
+        <div class="date">2026-06-01</div>
+        <div class="title">Local Memory</div>
+        <div class="summary">Daily Markdown notes, chronological links, and curated long-term recall.</div>
+      </article>
+      <article class="node">
+        <div class="date">2026-06-02</div>
+        <div class="title">Local RAG</div>
+        <div class="summary">Small document chunks ready for local embedding and search experiments.</div>
+      </article>
+      <article class="node">
+        <div class="date">Next</div>
+        <div class="title">Maintainer Workflows</div>
+        <div class="summary">Auditable automation for triage, release notes, and project recovery.</div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
