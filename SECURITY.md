@@ -12,7 +12,7 @@ a safe contact path.
 
 ## Sensitive Data
 
-AETHON OSS must not contain:
+KAIRON OSS must not contain:
 
 - account cookies
 - browser profiles

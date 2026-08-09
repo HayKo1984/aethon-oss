@@ -1,7 +1,7 @@
 from pathlib import Path
 
-from aethon_oss.memory import scan_memory_days
-from aethon_oss.rag import chunk_text
+from kairon_oss.memory import scan_memory_days
+from kairon_oss.rag import chunk_text
 
 
 def test_scan_memory_days():

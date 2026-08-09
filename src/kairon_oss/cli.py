@@ -31,7 +31,7 @@ def chunk_command(args: argparse.Namespace) -> int:
 
 
 def build_parser() -> argparse.ArgumentParser:
-    parser = argparse.ArgumentParser(prog="aethon-oss")
+    parser = argparse.ArgumentParser(prog="kairon-oss")
     sub = parser.add_subparsers(dest="command", required=True)
 
     scan = sub.add_parser("scan", help="Scan Markdown daily memory files.")

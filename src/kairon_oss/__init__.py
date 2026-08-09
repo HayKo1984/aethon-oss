@@ -1,4 +1,4 @@
-"""Public, sanitized AETHON OSS toolkit."""
+"""Public, sanitized KAIRON OSS toolkit."""
 
 __all__ = ["__version__"]
 __version__ = "0.1.0"

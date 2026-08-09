@@ -9,7 +9,7 @@ maintainer automation, release workflows, and core open-source work.
 
 ## Suggested Project Summary
 
-AETHON OSS is a local-first AI workspace for maintainers. It combines durable
+KAIRON OSS is a local-first AI workspace for maintainers. It combines durable
 Markdown memory, local model routing, auditable automation scripts, and visual
 project memory to make long-running coding and review workflows inspectable.
 
@@ -17,7 +17,7 @@ project memory to make long-running coding and review workflows inspectable.
 
 Codex would help accelerate:
 
-- extracting private AETHON workflows into safe public modules
+- extracting private KAIRON workflows into safe public modules
 - writing tests and documentation
 - building maintainer automation templates
 - improving security review for browser and filesystem automation
@@ -30,9 +30,9 @@ browser sessions, API keys, and account-specific automation state.
 
 ## Candidate Answers
 
-Project name: AETHON OSS
+Project name: KAIRON OSS
 
-Repository URL: https://github.com/HayKo1984/aethon-oss
+Repository URL: https://github.com/HayKo1984/kairon-oss
 
 Short description:
 
@@ -46,7 +46,7 @@ maintainer workflow automation around a local-first agent workspace.
 
 Repository qualification:
 
-AETHON OSS is newly public, but it packages repeatable local-first maintainer
+KAIRON OSS is newly public, but it packages repeatable local-first maintainer
 workflows from an active agent workspace: durable Markdown memory, local RAG
 chunking, auditable automation scripts, and documentation for safer AI-assisted
 maintenance. It is intended as a reusable reference for maintainers building

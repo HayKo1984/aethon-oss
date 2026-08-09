@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for helping improve AETHON OSS.
+Thanks for helping improve KAIRON OSS.
 
 ## Principles
 

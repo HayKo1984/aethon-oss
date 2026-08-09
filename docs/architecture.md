@@ -1,6 +1,6 @@
 # Architecture
 
-AETHON OSS is organized around four small ideas.
+KAIRON OSS is organized around four small ideas.
 
 ## 1. Markdown Memory
 
@@ -9,7 +9,7 @@ from those daily files. This keeps memory inspectable and avoids hidden state.
 
 ## 2. Local-First Model Routing
 
-The private AETHON system uses local models for low-latency and privacy-sensitive
+The private KAIRON system uses local models for low-latency and privacy-sensitive
 tasks, and stronger cloud models only where necessary. The public repo exposes the
 interfaces and patterns without shipping credentials or private model configs.
 

@@ -3,7 +3,7 @@ requires = ["setuptools>=69", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "aethon-oss"
+name = "kairon-oss"
 version = "0.1.0"
 description = "Local-first AI workspace patterns: Markdown memory, local RAG, and maintainer automation."
 readme = "README.md"
@@ -16,7 +16,7 @@ dependencies = []
 dev = ["pytest>=8.0", "ruff>=0.5"]
 
 [project.scripts]
-aethon-oss = "aethon_oss.cli:main"
+kairon-oss = "kairon_oss.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

@@ -15,5 +15,5 @@
 
 ## Long Term
 
-- Package AETHON OSS as a reusable local-first agent workspace template.
+- Package KAIRON OSS as a reusable local-first agent workspace template.
 - Support multiple memory backends while keeping Markdown as the source of truth.
